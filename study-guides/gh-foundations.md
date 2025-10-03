@@ -245,6 +245,18 @@ Describe code review with a codeowners file
 ```
 Explain the different options for providing a code review on a pull request (comment, approve, request changes, suggested changes)
 ```
+```
+Explain how to merge a pull request
+```
+```
+Describe the different merge strategies (merge commit, squash and merge, rebase and merge)
+```
+```
+Identify merge conflicts and how to resolve them
+```
+```
+Describe auto-merge and when to use it
+```
 **Discussions**
 ```
 Describe the difference between discussions and issues
